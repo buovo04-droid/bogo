@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#f7f8f3">
+    <meta name="description" content="온통대전 지역 카드 경험 기획 보고서">
+    <title>기획 보고서 — 온통대전 카드 프로젝트</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Noto+Sans+KR:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="report.css">
+    <script src="report.js" defer></script>
+  </head>
+  <body class="report-page">
+    <header class="report-header">
+      <a class="brand" href="index.html" aria-label="온통대전 홈으로">
+        <span class="brand-mark" aria-hidden="true">ㅇ</span>
+        <span>온통대전<span class="brand-caption">LOCAL CARD PROJECT</span></span>
+      </a>
+      <div class="report-header-actions">
+        <span class="draft-label"><i></i> 기획 제안 초안</span>
+        <button class="print-button" type="button" id="print-report">인쇄 / PDF 저장 <span aria-hidden="true">↗</span></button>
+        <a class="back-link" href="index.html">홈으로 <span aria-hidden="true">←</span></a>
+      </div>
+    </header>
+
+    <main class="report-main">
+      <section class="report-cover" id="overview">
+        <div class="cover-kicker"><span>PROJECT REPORT</span><span>LOCAL CARD EXPERIENCE</span></div>
+        <div class="cover-title">
+          <div>
+            <p class="cover-overline">OUR CITY, OUR VALUE</p>
+            <h1>온통대전 카드<br><span>기획 보고서</span></h1>
+          </div>
+          <p class="cover-lead">한 번의 결제가 동네의 다음 하루로 이어지도록.<br>시민과 지역 가게를 잇는 카드 경험을 제안합니다.</p>
+        </div>
+        <div class="cover-meta">
+          <div><span>PROJECT</span><strong>대전 지역 카드 서비스 경험 제안</strong></div>
+          <div><span>DOCUMENT</span><strong>기획안 · 초안</strong></div>
+          <div><span>FOCUS</span><strong>혜택 · 동네 발견 · 소비 경험</strong></div>
+        </div>
+        <a class="cover-scroll" href="#background">보고서 읽기 <span aria-hidden="true">↓</span></a>
+      </section>
+
+      <div class="report-layout">
+        <nav class="report-toc" aria-label="보고서 목차">
+          <p>CONTENTS</p>
+          <a href="#background"><span>01</span> 기획 배경과 목표</a>
+          <a href="#strategy"><span>02</span> 핵심 서비스 제안</a>
+          <a href="#experience"><span>03</span> 사용자 경험 흐름</a>
+          <a href="#impact"><span>04</span> 기대 효과와 실행안</a>
+          <a class="toc-home" href="index.html">← 소개 페이지</a>
+        </nav>
+
+        <article class="report-content">
+          <section class="report-section" id="background">
+            <div class="report-section-heading"><span>01 / BACKGROUND</span><span>기획 배경</span></div>
+            <h2>지역에서 쓰는 경험을<br>지역을 알아가는 경험으로.</h2>
+            <p class="report-lead">지역 카드의 사용 순간을 넘어, 시민이 동네 가게를 발견하고 자신의 소비가 지역과 연결되는 과정을 쉽게 이해하도록 하는 것이 이 제안의 출발점입니다.</p>
+            <div class="report-callout">
+              <span class="callout-mark" aria-hidden="true">✳</span>
+              <div><strong>기획 관점</strong><p>결제 편의에 더해, ‘어디서 쓰면 좋을지’와 ‘내 소비가 어떤 의미인지’를 자연스럽게 보여주는 경험을 설계합니다.</p></div>
+            </div>
+            <h3 class="report-subheading">프로젝트 목표</h3>
+            <div class="goal-grid">
+              <div><span>GOAL 01</span><strong>쉽게 이해되는 혜택</strong><p>조건과 내용을 명확하게 전달해 혜택을 찾고 사용하는 부담을 낮춥니다.</p></div>
+              <div><span>GOAL 02</span><strong>동네 가게와 연결</strong><p>가까운 지역 가게를 발견하고 방문으로 이어지는 접점을 제안합니다.</p></div>
+              <div><span>GOAL 03</span><strong>소비 경험의 가시화</strong><p>지역에서의 이용 내역을 보기 쉽게 정리해 다음 선택을 돕습니다.</p></div>
+            </div>
+            <p class="report-caveat">※ 위 내용은 정량 조사 결과가 아닌 기획 가설입니다. 실제 문제 규모와 우선순위는 시민 및 가맹점 조사로 검증해야 합니다.</p>
+          </section>
+
+          <section class="report-section" id="strategy">
+            <div class="report-section-heading"><span>02 / STRATEGY</span><span>서비스 제안</span></div>
+            <h2>일상 혜택, 가게 발견,<br>소비 리포트를 한 흐름에.</h2>
+            <p class="report-lead">각 기능이 따로 보이지 않도록 ‘혜택을 이해하고 → 동네에서 사용하고 → 경험을 확인하는’ 순서로 연결합니다.</p>
+            <div class="strategy-table" role="table" aria-label="핵심 서비스 제안">
+              <div class="strategy-row strategy-head" role="row"><span role="columnheader">제안</span><span role="columnheader">사용자에게 제공하는 가치</span><span role="columnheader">설계 방향</span></div>
+              <div class="strategy-row" role="row"><strong role="cell"><span>01</span> 일상 혜택</strong><span role="cell">혜택의 조건과 적용 여부를 결제 전에 이해</span><span role="cell">짧고 명확한 문구, 적용 기준 안내</span></div>
+              <div class="strategy-row" role="row"><strong role="cell"><span>02</span> 동네 발견</strong><span role="cell">생활 반경 안의 가게와 새로운 장소 탐색</span><span role="cell">가까운 곳 중심의 가게 정보와 분류</span></div>
+              <div class="strategy-row" role="row"><strong role="cell"><span>03</span> 소비 리포트</strong><span role="cell">기간별 이용 흐름과 지역 내 소비 확인</span><span role="cell">이해하기 쉬운 요약, 개인정보 최소화</span></div>
+            </div>
+            <div class="audience-note">
+              <div><span>PRIMARY AUDIENCE</span><strong>대전 시민</strong><p>간편한 혜택 확인과 생활권 가게 탐색을 원하는 카드 이용자</p></div>
+              <div><span>LOCAL PARTNER</span><strong>지역 가맹점</strong><p>가게 정보 노출과 새로운 방문 기회를 기대하는 지역 사업자</p></div>
+            </div>
+            <p class="report-caveat">※ 혜택 종류·규모, 가맹점 정보 제공 범위, 데이터 활용 방식은 관련 운영 정책과 당사자 협의 후 확정해야 합니다.</p>
+          </section>
+
+          <section class="report-section" id="experience">
+            <div class="report-section-heading"><span>03 / EXPERIENCE</span><span>이용 흐름</span></div>
+            <h2>찾기부터 다시 찾기까지,<br>끊김 없는 네 단계.</h2>
+            <p class="report-lead">앱 기능을 더하는 데 그치지 않고, 이용자가 다음 행동을 쉽게 선택할 수 있도록 각 단계의 안내를 설계합니다.</p>
+            <ol class="experience-steps">
+              <li><span>01</span><div><strong>발견하기</strong><p>주변 가게와 업종별 정보를 탐색합니다.</p></div><b>가까운 곳 찾기</b></li>
+              <li><span>02</span><div><strong>혜택 확인하기</strong><p>사용 가능 여부와 주요 조건을 먼저 확인합니다.</p></div><b>조건을 쉽게 안내</b></li>
+              <li><span>03</span><div><strong>결제하기</strong><p>기존 카드 이용 흐름을 방해하지 않고 결제합니다.</p></div><b>간편한 결제</b></li>
+              <li><span>04</span><div><strong>돌아보기</strong><p>이용 내역을 확인하고 다음 동네 탐색으로 이어갑니다.</p></div><b>소비 경험 요약</b></li>
+            </ol>
+            <div class="design-principle"><span>DESIGN PRINCIPLE</span><p>사용자가 정보를 찾으러 다니기보다, 필요한 순간에 핵심 내용을 먼저 알아볼 수 있게 합니다.</p></div>
+          </section>
+
+          <section class="report-section" id="impact">
+            <div class="report-section-heading"><span>04 / IMPACT</span><span>기대 효과와 실행</span></div>
+            <h2>작게 검증하고,<br>확인된 가치부터 넓혀갑니다.</h2>
+            <p class="report-lead">효과를 미리 단정하지 않고, 시민과 가맹점의 실제 반응을 확인하며 단계적으로 개선하는 접근을 제안합니다.</p>
+            <h3 class="report-subheading">검증 지표 제안</h3>
+            <div class="metric-list">
+              <div><span>이해도</span><p>혜택 조건을 정확히 이해했는지 사용자 테스트로 확인</p></div>
+              <div><span>발견 경험</span><p>가게 정보 탐색에서 상세 정보 확인까지의 흐름 점검</p></div>
+              <div><span>재사용 의향</span><p>사용 후 설문을 통해 편의성과 재이용 의향 파악</p></div>
+              <div><span>가맹점 반응</span><p>정보 노출의 정확성 및 운영 부담에 대한 의견 수렴</p></div>
+            </div>
+            <h3 class="report-subheading">단계별 추진안</h3>
+            <div class="roadmap">
+              <div><span>PHASE 01</span><strong>요구 확인</strong><p>시민·가맹점 인터뷰, 정책 및 데이터 범위 검토</p></div>
+              <div><span>PHASE 02</span><strong>시안 검증</strong><p>혜택 안내와 가게 탐색 화면의 사용성 테스트</p></div>
+              <div><span>PHASE 03</span><strong>시범 적용</strong><p>운영 조건을 충족한 범위에서 제한적으로 적용·평가</p></div>
+            </div>
+            <div class="report-callout final-callout">
+              <span class="callout-mark" aria-hidden="true">↗</span>
+              <div><strong>제안 요약</strong><p>온통대전을 결제 수단에서 지역을 발견하고, 소비 경험을 돌아보는 연결점으로 확장합니다. 구체적인 혜택과 일정은 조사와 운영 협의를 거쳐 결정합니다.</p></div>
+            </div>
+          </section>
+
+          <p class="report-disclaimer">본 문서는 아이디어 구체화를 위한 기획 초안입니다. 실제 정책, 예산, 운영 조건 및 서비스 데이터에 대한 확인을 대신하지 않습니다.</p>
+        </article>
+      </div>
+    </main>
+
+    <footer class="report-footer"><a href="index.html">온통대전 카드 프로젝트</a><span>LOCAL CARD EXPERIENCE · CONCEPT PROPOSAL</span><a href="#overview">맨 위로 ↑</a></footer>
+  </body>
+</html>

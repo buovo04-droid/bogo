@@ -1,0 +1,170 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#f7f8f3">
+    <meta name="description" content="대전의 동네 가게와 시민을 더 가깝게 잇는 온통대전 카드 기획안">
+    <title>온통대전 — 동네의 가치가 도는 카드</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Noto+Sans+KR:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <script src="app.js" defer></script>
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="#home" aria-label="온통대전 홈">
+        <span class="brand-mark" aria-hidden="true">ㅇ</span>
+        <span>온통대전<span class="brand-caption">LOCAL CARD PROJECT</span></span>
+      </a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-nav">
+        <span></span><span></span><span class="sr-only">메뉴 열기</span>
+      </button>
+      <nav class="primary-nav" id="primary-nav" aria-label="주요 메뉴">
+        <a href="#idea">기획 의도</a>
+        <a href="#benefits">혜택 설계</a>
+        <a href="#journey">사용 경험</a>
+        <a class="nav-cta" href="report.html">기획 보고서 <span aria-hidden="true">↗</span></a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero section-wrap" id="home">
+        <div class="hero-copy">
+          <p class="eyebrow"><span class="eyebrow-dot"></span> OUR CITY, OUR VALUE</p>
+          <h1>대전의 오늘을,<br>더 <span>가깝게.</span></h1>
+          <p class="hero-description">한 번의 결제가 동네의 다음 하루로 이어지도록.<br>시민과 가게, 지역을 잇는 새로운 카드 경험을 제안합니다.</p>
+          <a class="text-link" href="#idea">기획안 살펴보기 <span aria-hidden="true">↓</span></a>
+          <div class="hero-note"><span class="note-line"></span> LOCAL LOVE, EVERY DAY</div>
+        </div>
+        <div class="hero-art" aria-label="온통대전 카드 디자인 시안">
+          <div class="orbit orbit-one"></div>
+          <div class="orbit orbit-two"></div>
+          <div class="sun"></div>
+          <div class="card-shadow"></div>
+          <article class="payment-card">
+            <div class="card-top"><span>온통대전</span><span class="card-chip" aria-hidden="true"></span></div>
+            <div class="card-wave" aria-hidden="true"><i></i><i></i><i></i></div>
+            <div class="card-bottom"><span>우리 동네를 위한 한 장</span><span>LOCAL<br>PAY</span></div>
+          </article>
+          <span class="floating-tag tag-left">동네를 잇다 <b>↗</b></span>
+          <span class="floating-tag tag-right"><span class="tag-dot"></span> MADE FOR DAEJEON</span>
+          <div class="art-caption"><span>01</span> A LITTLE MORE LOCAL</div>
+        </div>
+        <div class="hero-bottom">
+          <span>대전의 소비가 대전의 내일이 되는 방법</span>
+          <span class="scroll-hint">SCROLL TO EXPLORE <span aria-hidden="true">↓</span></span>
+        </div>
+      </section>
+
+      <section class="intro section-wrap" id="idea">
+        <div class="section-label"><span>01 / THE IDEA</span><span>기획 의도</span></div>
+        <div class="intro-content">
+          <h2>쓸수록 가까워지는<br>우리 동네의 <span>선순환.</span></h2>
+          <div class="intro-aside">
+            <p>지역화폐의 가치는 결제 순간에 끝나지 않습니다. 시민의 선택이 동네 가게의 힘이 되고, 그 힘이 다시 더 살기 좋은 대전을 만듭니다.</p>
+            <p>온통대전을 ‘결제 수단’에서 ‘지역을 경험하는 시작점’으로 확장합니다.</p>
+          </div>
+        </div>
+        <div class="cycle">
+          <div class="cycle-step"><span>01</span><b>시민의 선택</b><small>가까운 곳에서 소비해요</small></div>
+          <span class="cycle-arrow" aria-hidden="true">→</span>
+          <div class="cycle-step"><span>02</span><b>동네의 성장</b><small>지역 가게에 힘이 돼요</small></div>
+          <span class="cycle-arrow" aria-hidden="true">→</span>
+          <div class="cycle-step"><span>03</span><b>대전의 내일</b><small>좋은 동네가 이어져요</small></div>
+          <span class="cycle-loop" aria-hidden="true">↗</span>
+        </div>
+      </section>
+
+      <section class="benefits-section" id="benefits">
+        <div class="section-wrap benefits-inner">
+          <div class="section-label light"><span>02 / THE BENEFIT</span><span>혜택 설계</span></div>
+          <div class="benefits-heading">
+            <div><p class="eyebrow light-eyebrow">MORE THAN A PAYMENT</p><h2>혜택은 쉽게,<br>경험은 <span>풍성하게.</span></h2></div>
+            <p class="benefits-lead">복잡한 설명보다 직관적인 혜택.<br>언제 어디서나 이해하기 쉬운 지역 카드 경험을 만듭니다.</p>
+          </div>
+          <div class="benefit-layout">
+            <div class="benefit-tabs" role="tablist" aria-label="혜택 아이디어 선택">
+              <button class="benefit-tab is-active" id="tab-daily" type="button" role="tab" aria-selected="true" aria-controls="benefit-panel" data-benefit="daily"><span>01</span> 매일 쓰는 혜택 <span class="tab-arrow">↗</span></button>
+              <button class="benefit-tab" id="tab-local" type="button" role="tab" aria-selected="false" aria-controls="benefit-panel" data-benefit="local"><span>02</span> 동네 발견의 재미 <span class="tab-arrow">↗</span></button>
+              <button class="benefit-tab" id="tab-clear" type="button" role="tab" aria-selected="false" aria-controls="benefit-panel" data-benefit="clear"><span>03</span> 한눈에 보는 소비 <span class="tab-arrow">↗</span></button>
+            </div>
+            <article class="benefit-card" id="benefit-panel" role="tabpanel" aria-labelledby="tab-daily">
+              <div class="benefit-card-top"><span class="mini-icon" aria-hidden="true">✳</span><span class="card-index">BENEFIT 01</span></div>
+              <div class="benefit-card-content"><p class="benefit-kicker">EVERYDAY REWARD</p><h3>쓸 때마다<br>기분 좋은 한 걸음.</h3><p class="benefit-description">생활비 결제와 연결된 직관적인 혜택으로, 지역에서 쓰는 즐거움을 매일 느끼게 합니다.</p></div>
+              <div class="benefit-card-footer"><span>일상에 자연스럽게</span><span aria-hidden="true">↗</span></div>
+            </article>
+          </div>
+          <p class="proposal-note">※ 혜택 내용은 기획 제안이며, 실제 운영 시 정책 및 가맹점 기준에 따라 조정됩니다.</p>
+        </div>
+      </section>
+
+      <section class="journey section-wrap" id="journey">
+        <div class="section-label"><span>03 / THE EXPERIENCE</span><span>사용 경험</span></div>
+        <div class="journey-heading"><h2>카드 한 장으로<br>동네와 <span>더 가까이.</span></h2><p>찾고, 쓰고, 다시 발견하는 흐름을<br>하나의 편리한 경험으로 연결합니다.</p></div>
+        <div class="journey-grid">
+          <article class="journey-card">
+            <div class="journey-number">01 <span>DISCOVER</span></div>
+            <div class="map-visual" aria-hidden="true"><span class="map-road road-a"></span><span class="map-road road-b"></span><span class="map-road road-c"></span><span class="map-park"></span><span class="map-pin pin-a">✳</span><span class="map-pin pin-b">✳</span><span class="map-label">내 주변의 발견</span></div>
+            <h3>오늘의 동네를 발견해요</h3><p>내 주변의 지역 가게와 새로운 장소를 쉽게 찾아요.</p>
+          </article>
+          <article class="journey-card">
+            <div class="journey-number">02 <span>PAY</span></div>
+            <div class="phone-visual" aria-hidden="true"><div class="phone-notch"></div><div class="phone-label">이번 달 동네 소비</div><div class="phone-amount">₩ 128,400</div><div class="phone-chart"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><div class="phone-caption">동네 가게에서 <b>12회</b> 결제</div><div class="phone-progress"><i></i></div></div>
+            <h3>익숙한 결제를 이어가요</h3><p>매끄러운 결제와 함께 지역에서 쓴 경험을 쌓아요.</p>
+          </article>
+          <article class="journey-card">
+            <div class="journey-number">03 <span>CONNECT</span></div>
+            <div class="community-visual" aria-hidden="true"><div class="community-circle circle-a">우리 동네</div><div class="community-circle circle-b">단골 가게</div><div class="community-circle circle-c">나의 소비</div><span class="community-center">대전<br>ON</span><i class="community-line line-a"></i><i class="community-line line-b"></i><i class="community-line line-c"></i></div>
+            <h3>소비가 지역과 연결돼요</h3><p>내 선택이 동네에 만든 변화를 알아가요.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="report-categories section-wrap" id="report">
+        <div class="section-label"><span>04 / THE REPORT</span><span>기획 보고서</span></div>
+        <div class="report-heading">
+          <div><p class="eyebrow">EXPLORE THE PROPOSAL</p><h2>더 자세한 기획을<br><span>카테고리별로.</span></h2></div>
+          <a class="report-all-link" href="report.html">보고서 전체 보기 <span aria-hidden="true">↗</span></a>
+        </div>
+        <div class="report-category-grid">
+          <a class="report-category" href="report.html#background">
+            <span class="report-category-number">01 / BACKGROUND</span>
+            <strong>기획 배경과 목표</strong>
+            <span class="report-category-description">지역 카드 경험의 기회와 프로젝트가 지향하는 방향</span>
+            <span class="report-category-arrow" aria-hidden="true">↗</span>
+          </a>
+          <a class="report-category" href="report.html#strategy">
+            <span class="report-category-number">02 / STRATEGY</span>
+            <strong>핵심 서비스 제안</strong>
+            <span class="report-category-description">혜택, 동네 발견, 소비 리포트를 연결하는 설계</span>
+            <span class="report-category-arrow" aria-hidden="true">↗</span>
+          </a>
+          <a class="report-category" href="report.html#experience">
+            <span class="report-category-number">03 / EXPERIENCE</span>
+            <strong>사용자 경험 흐름</strong>
+            <span class="report-category-description">발견부터 결제와 재방문으로 이어지는 여정</span>
+            <span class="report-category-arrow" aria-hidden="true">↗</span>
+          </a>
+          <a class="report-category" href="report.html#impact">
+            <span class="report-category-number">04 / IMPACT</span>
+            <strong>기대 효과와 실행안</strong>
+            <span class="report-category-description">기대 가치, 검증 지표, 단계별 추진 방향</span>
+            <span class="report-category-arrow" aria-hidden="true">↗</span>
+          </a>
+        </div>
+      </section>
+
+      <section class="vision-section" id="vision">
+        <div class="section-wrap vision-inner">
+          <div class="vision-top"><span>OUR VISION</span><span>대전의 가치를 잇는 카드</span></div>
+          <p class="vision-quote">“한 번의 결제가<br>더 좋은 동네를 만드는<br><span>작은 시작이 되도록.</span>”</p>
+          <div class="vision-bottom"><span>온통대전 카드 기획 제안</span><a href="#home">처음으로 <span aria-hidden="true">↑</span></a></div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer"><a class="footer-brand" href="#home">온통대전</a><span>LOCAL CARD PROJECT · CONCEPT PROPOSAL</span><span>대전의 오늘을, 더 가깝게.</span></footer>
+  </body>
+</html>
